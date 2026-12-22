@@ -1,0 +1,6 @@
+{
+  "name": "Lavender Keycap Sculpture",
+  "description": "Minimalist interactive 3D tactile puzzle sculpture composed of a 5×5 grid of frosted lavender glass, soft ceramic, and translucent purple acrylic rounded cubes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

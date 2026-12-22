@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  background: radial-gradient(
+    ellipse 95% 85% at 50% 42%,
+    #ffffff 0%,
+    #f9f6fd 34%,
+    #efe8fa 70%,
+    #e4daf6 100%
+  );
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+  outline: none;
+}
